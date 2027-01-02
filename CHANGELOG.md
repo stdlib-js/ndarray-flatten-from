@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-31)
+## Unreleased (2027-01-02)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`d33b247`](https://github.com/stdlib-js/stdlib/commit/d33b24743249a9543ec7adae57f1a4a342eca649) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/flatten-from` [(#18107)](https://github.com/stdlib-js/stdlib/pull/18107) _(by Philipp Burckhardt)_
 -   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`b2c57cc`](https://github.com/stdlib-js/stdlib/commit/b2c57ccf2c715eb0d1711b4240e38e03957fb2c4) - **docs:** add missing comments [(#17244)](https://github.com/stdlib-js/stdlib/pull/17244) _(by Philipp Burckhardt)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
